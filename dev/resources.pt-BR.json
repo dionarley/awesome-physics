@@ -7,7 +7,7 @@
     "code": "GPL-3.0-or-later"
   },
   "generated_from": "README.pt-BR.md",
-  "count": 657,
+  "count": 658,
   "sections": [
     {
       "title": "Plataformas de Aprendizagem e Cursos",
@@ -482,6 +482,14 @@
           "name": "Physion",
           "url": "https://physion.net/",
           "description": "Kit de simulação e construção de física 2D.",
+          "tags": [
+            "Free"
+          ]
+        },
+        {
+          "name": "Bridge Stress Test",
+          "url": "https://antgames.ai/play/bridge-stress-test/",
+          "description": "Simulador de física estrutural de pontes no navegador com visualização em tempo real de tensão e compressão, treliças de madeira, corda, ferro e aço, 60 fases e modo sandbox.",
           "tags": [
             "Free"
           ]

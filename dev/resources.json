@@ -7,7 +7,7 @@
     "code": "GPL-3.0-or-later"
   },
   "generated_from": "README.md",
-  "count": 657,
+  "count": 658,
   "sections": [
     {
       "title": "Learning Platforms and Courses",
@@ -482,6 +482,14 @@
           "name": "Physion",
           "url": "https://physion.net/",
           "description": "2D physics simulation and construction toolkit.",
+          "tags": [
+            "Free"
+          ]
+        },
+        {
+          "name": "Bridge Stress Test",
+          "url": "https://antgames.ai/play/bridge-stress-test/",
+          "description": "Browser-based structural physics bridge-building simulation with real-time tension and compression stress visualization, timber/rope/iron/steel trusses, 60 levels, and a sandbox.",
           "tags": [
             "Free"
           ]
