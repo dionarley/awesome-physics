@@ -115,6 +115,7 @@ Contributions are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) and
 - [Tracker Video Analysis](https://physlets.org/tracker/) - Open source video analysis and modeling tool. `[OS]` `[Free]`
 - [Algodoo](https://www.algodoo.com/) - 2D physics sandbox with interactive building tools. `[Free]`
 - [Physion](https://physion.net/) - 2D physics simulation and construction toolkit. `[Free]`
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Browser-based structural physics bridge-building simulation with real-time tension and compression stress visualization, timber/rope/iron/steel trusses, 60 levels, and a sandbox. `[Free]`
 - [Phyphox](https://phyphox.org/) - Turns your smartphone into a physics laboratory. `[OS]` `[Free]`
 - [Phet Teacher Tips](https://phet.colorado.edu/en/teaching-resources) - Guides and activities to use simulations in class. `[OA]` `[CC]` `[Free]`
 - [SimuLAB](https://www.simulab.it/) - Virtual laboratory simulations for schools. `[Freemium]`
